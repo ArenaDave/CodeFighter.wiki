@@ -5,9 +5,9 @@ Based loosely on [CodeCombat](https://codecombat.com/)
 # The Game Idea
 Players will write .NET code to command their ships (starting with 1 ship and moving to fleets) to engage in battle with enemy ships on a 2-dimensional grid.
 
-Scenarios are pre-generated (XML? JSON?); eventually players should be able to customize their fleet (future feature: ship building?) and earn loot (freemium-style?).
+Scenarios are pre-generated (XML? JSON?); eventually players should be able to customize their fleet (future feature: ship building?), unlock tech (research tree, freemium opportunity), and earn loot (freemium-opportunity as well).
 
-A database will track players and their fleets, as well as let players store 'libraries' of code snippets for reuse in other levels (my #1 frustration with codecombat
+A database will track players and their fleets, as well as let players store 'libraries' of code snippets for reuse in other levels (my #1 frustration with CodeCombat).
 
 Game is 'real-time-turn-based': each turn is simulated and displayed, then the next turn is automatically simulated and displayed. Player input is limited to starting the level and stopping the level, everything during the level is run based on the AI code the player wrote.
 
