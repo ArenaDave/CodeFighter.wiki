@@ -3,7 +3,7 @@ Welcome to the CodeFighter wiki!
 Based loosely on [CodeCombat](https://codecombat.com/)
 
 # The Game Idea
-Players will write .NET code to command their ships (starting with 1 ship and moving to fleets) to engage in battle with enemy ships on a 2-dimensional grid.
+Players will write .NET code to command their ships (starting with 1 ship and moving to fleets) to engage in battle with enemy ships on a 2-dimensional [Combat Grid](https://github.com/ArenaDave/CodeFighter/wiki/Combat-Grid)
 
 Scenarios are pre-generated (stored in database); eventually players should be able to customize their fleet (future feature: ship building?), unlock tech (research tree, freemium opportunity), and earn loot (freemium-opportunity as well).
 
