@@ -5,7 +5,7 @@ Based loosely on [CodeCombat](https://codecombat.com/)
 # The Game Idea
 Players will [write C# code](https://github.com/ArenaDave/CodeFighter/wiki/Code-Entry) to command their ships (starting with 1 ship and moving to fleets) to engage in battle with enemy ships on a 2-dimensional [Combat Grid](https://github.com/ArenaDave/CodeFighter/wiki/Combat-Grid)
 
-Scenarios are pre-generated (stored in database); eventually players should be able to customize their fleet (future feature: ship building?), unlock tech (research tree, freemium opportunity), and earn loot (freemium-opportunity as well).
+Players will attempt to complete one or more [fixed scenarios](https://github.com/ArenaDave/CodeFighter/wiki/Scenarios).
 
 The game will track players and their fleets, their scores in each scenario (for leaderboards), as well as let players store 'libraries' of code snippets for reuse in other levels (my #1 frustration with CodeCombat).
 
