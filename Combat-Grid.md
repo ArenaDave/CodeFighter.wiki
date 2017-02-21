@@ -1,4 +1,4 @@
-The Combat Grid is an HTML/CSS/JS page.
+The Combat Grid is an HTML/CSS/JS page with Bootstrap styling.
 
 It will load a sprite-sheet declared in the HTML manifest (for local caching) for all images.
 
