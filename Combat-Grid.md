@@ -1,4 +1,4 @@
-The Combat Grid is an HTML/CSS/JS page with Bootstrap styling.
+The Combat Grid is an HTML/CSS/JS page with [Bootstrap styling](https://github.com/ArenaDave/CodeFighter/wiki/Visual-style).
 
 It will load a sprite-sheet declared in the HTML manifest (for local caching) for all images.
 
