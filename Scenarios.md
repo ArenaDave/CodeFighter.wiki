@@ -6,3 +6,5 @@ Scenarios are defined as:
 * Objectives: For 1.0 this will just be 'destroy enemy ships' or 'survive X turns', but I'd like to add other options, such as occupying specific locations or escorting friendly ship(s) with fixed AI.
 
 These will be stored in the database, and a scenario editor will be built at some point.
+
+Eventually players should be able to customize their fleet (future feature: ship building), unlock tech (research tree, freemium opportunity), and earn loot (freemium-opportunity as well).
