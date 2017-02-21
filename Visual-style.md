@@ -1,4 +1,4 @@
-The visual style is 8-bit graphics, hearkening back to Tyrian and Masters of Orion.
+The visual style is 8-bit graphics, more like Tyrian, Space Empires 3, and Masters of Orion.
 
 Pages will use a darker theme with lots of blacks, grays, and blues.
 
