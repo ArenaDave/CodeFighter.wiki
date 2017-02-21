@@ -5,7 +5,7 @@ Based loosely on [CodeCombat](https://codecombat.com/)
 # The Idea
 Players will [write C# code](https://github.com/ArenaDave/CodeFighter/wiki/Code-Entry) to command their ships to engage in battle with enemy ships on a 2-dimensional [Combat Grid](https://github.com/ArenaDave/CodeFighter/wiki/Combat-Grid)
 
-Players will attempt to complete [fixed scenarios](https://github.com/ArenaDave/CodeFighter/wiki/Scenarios), each completed scenario unlocking additional scenarios (forming both an instructional path and a game campaign), and the player's score in each scenario will be used for leaderboards.
+Players will attempt to complete [fixed scenarios](https://github.com/ArenaDave/CodeFighter/wiki/Scenarios), each completed scenario unlocking additional scenarios (forming both an instructional path and a game campaign), and the player's score in each scenario will be used for [leaderboards](https://github.com/ArenaDave/CodeFighter/wiki/Leaderboards).
 
 The game will track players and let them store 'libraries' of code snippets for reuse in other levels (my #1 frustration with CodeCombat). These libraries will be limited to a certain size, to avoid bloating the database.
 
