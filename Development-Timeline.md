@@ -1,3 +1,6 @@
+## Version 0.0
+Simple animation proof of concept: HTML 5 canvas with background, ships, and animations. Animations include ship moving, weapons fire, and explosion.
+
 ## Version 0.1
 Simple client/server proof of concept: WebAPI endpoints feeding sprites and animations to HTML 5 Canvas. Everything hard-coded.
 
