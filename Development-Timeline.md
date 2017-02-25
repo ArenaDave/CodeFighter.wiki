@@ -2,7 +2,7 @@
 Simple animation proof of concept: HTML 5 canvas with background, ships, and animations. Animations include ship moving, weapons fire, and explosion.
 
 ## Version 0.1
-Simple client/server proof of concept: WebAPI endpoints feeding ations to HTML View. Everything hard-coded.
+Simple client/server proof of concept: WebAPI endpoints feeding actions to HTML View. Everything hard-coded.
 
 ## Version 0.2
 Combat resolution logic (game loop), hard-coded AI, actual combat screen. Single scenario hard-coded.
