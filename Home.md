@@ -16,7 +16,7 @@ Players will attempt to complete [fixed scenarios](https://github.com/ArenaDave/
 
 The game will track players and let them store 'libraries' of code snippets for reuse in other levels (my #1 frustration with CodeCombat). These libraries will be limited to a certain size, to avoid bloating the database.
 
-The game engine is 'real-time-turn-based': an entire scenario is simulated server-side, and the animations of the results are sent as a queue to the client to display. Player input is limited to starting the scenario and stopping it, while everything during the run is based on the AI code the player wrote. So to change their ship's AI the player will stop the run, change the code, and start a new run.
+The [game engine](https://github.com/ArenaDave/CodeFighter/wiki/Game-Engine) is 'real-time-turn-based': an entire scenario is simulated server-side, and the animations of the results are sent as a queue to the client to display. Player input is limited to starting the scenario and stopping it, while everything during the run is based on the AI code the player wrote. So to change their ship's AI the player will stop the run, change the code, and start a new run.
 
 # The Tech
 
