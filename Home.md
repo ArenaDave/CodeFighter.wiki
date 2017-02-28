@@ -26,7 +26,7 @@ Two main screens consisting of HTML/CSS/JS:
 * [Code Entry](https://github.com/ArenaDave/CodeFighter/wiki/Code-Entry)
 
 ## Server-side 
-[.NET Core and SQL Server tech stack](https://github.com/ArenaDave/CodeFighter/wiki/Server)
+[.NET Core and SQL Server tech stack](https://github.com/ArenaDave/CodeFighter/wiki/Server-Tech)
 
 # The Timeline
 
