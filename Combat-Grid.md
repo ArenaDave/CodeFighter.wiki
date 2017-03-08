@@ -13,3 +13,6 @@ An object defined as: an ID (int), a sprite definition, a source location (x,y),
 
 ### Explosions
 An object defined as: location (x,y), inner location(x,y), size multiplier (float). This represents weapon impact (post-shields) and ship destruction. Location is the grid coordinate, inner location is the center pixel in the grid (for off-center weapon impacts), size multiplier can increase or decrease the size of the sprite.
+
+## Combat Details:
+scrollable div: https://jsfiddle.net/z60pkbm0/
