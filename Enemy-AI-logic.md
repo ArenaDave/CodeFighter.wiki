@@ -1,4 +1,4 @@
-_For the following, "Enemy" means the AI, and "Player" means the AI's opponent. _
+_For the following, "Enemy" means the AI, and "Player" means the AI's opponent._
 
 ### Targeting Logic
 Evaluate distances from each Enemy ship to each Player ship to determine the "center" of the fight.  
@@ -25,9 +25,12 @@ Calculate the HP of the target Player ship and record it in a collection.
 Calculate as follows:
 Add the current Enemy ship to the set of ships attacking this Target Player ship.  
 Calculate total Enemy Lifespan for the set of Enemy ships attacking this Target Player ship as:  
-> Sum of Enemy ship HP / (Player ship DPR - max HP recovery for Enemy Ships) = Enemy Lifespan (in rounds).  
+> Sum of Enemy ship HP / (Player ship DPR - best HP recovery for any one Enemy Ship in set) = Enemy Lifespan (in rounds).  
+
 Calculate Total Damage for the set of Enemy ships attacking this Target Player ship as follows:  
 > Sum of Enemy ship DPR * Lifespan = Sum of Enemy Damage.  
+
 Calculate Kill Ratio for the set of Enemy ships attacking this Target Player ship as:
 > Sum of Enemy Damage / Player ship HP = Kill Ratio
+
 If Kill Ratio >= 1, the next Enemy ship will need to pick a new Target Player ship.  
