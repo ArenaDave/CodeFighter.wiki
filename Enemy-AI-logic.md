@@ -11,3 +11,9 @@ This should cause a swarming behavior, where the Enemy ships will mass attack on
 1 - Damage Per Round is calculated for each weapon as: Damage / Reload +  0.05 * (Damage * Crit Multiplier / Reload). 
 
 2 - Orders are: if any shields are still up, move to within range of the shortest range weapon (or move to another point still at the same distance, if already in range), and fire all weapons that are in range; otherwise move as far away from all Player ships as possible (or if no move would be farther from all Player ships, kamikaze mode: ram Player ship if adjacent, otherwise move towards nearest Player ship).
+
+### Alternate logic
+First four lines are the same.  
+Sum of Enemy ship HP / (Player ship DPR - max HP recovery for Enemy Ships) = Enemy Lifespan (in rounds).  
+Sum of Enemy ship DPR * Lifespan = Sum of Enemy Damage.  
+Sum of Enemy Damage / Player ship HP = Ratio, add Enemy ships until Ratio >= 1.  
