@@ -3,7 +3,8 @@ _For the following, "Enemy" means the AI, and "Player" means the AI's opponent._
 ### Targeting Logic
 Evaluate distances from each Enemy ship to each Player ship to determine the "center" of the fight.  
 Sort the Enemy ships by distance from the center (descending).  
-For the center-most Enemy, find the closest Player ship and assume that it will attack that ship.  
+For each Enemy ship, starting with the center-most:  
+If there is not already a Target Player ship, find the closest Player ship and assume that it will attack that ship.  
 Calculate the HP of the target Player ship and record it in a collection.  
 Calculate the Damage Per Round<sup>1</sup> of the Enemy ship, and compare it to the remaining HP of the Player ship: if it is greater than the remaining HP, the next Enemy ship in the list will pick a new target (closest Player ship not already targeted), otherwise add the Enemy ship's DPR to the total targeting that Player ship and move to the next Enemy ship. 
 
@@ -20,7 +21,8 @@ This should cause a swarming behavior, where the Enemy ships will mass attack on
 ### Alternate logic
 Evaluate distances from each Enemy ship to each Player ship to determine the "center" of the fight.  
 Sort the Enemy ships by distance from the center (descending).  
-Starting with the center-most Enemy, find the closest Player ship (the Target).  
+For each Enemy ship, starting with the center-most:  
+If there is not already a Target Player ship, find the closest Player ship and assume that it will attack that ship.   
 Calculate the HP of the target Player ship and record it in a collection.  
 Calculate as follows:
 Add the current Enemy ship to the set of ships attacking this Target Player ship.  
